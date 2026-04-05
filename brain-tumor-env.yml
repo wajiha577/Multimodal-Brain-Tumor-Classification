@@ -1,0 +1,41 @@
+name: btumor-env
+
+channels:
+  - pytorch
+  - nvidia
+  - conda-forge
+  - defaults
+
+dependencies:
+  # Python
+  - python=3.10
+
+  # PyTorch (CUDA 11.8 — change cu118 to cpu if no GPU)
+  - pytorch=2.1.0
+  - torchvision=0.16.0
+  - torchaudio=2.1.0
+  - pytorch-cuda=11.8
+
+  # Scientific stack
+  - numpy=1.26.4
+  - matplotlib=3.8.4
+  - seaborn=0.13.2
+
+  # ML utilities
+  - scikit-learn=1.4.2
+
+  # Jupyter
+  - jupyter
+  - notebook
+
+  # Image processing
+  - opencv
+
+  # General utilities (stdlib modules — no install needed)
+  # os, time, warnings, pathlib are all part of Python stdlib
+
+  # pip-only packages
+  - pip
+  - pip:
+    - timm==0.9.16
+    - scikit-image
